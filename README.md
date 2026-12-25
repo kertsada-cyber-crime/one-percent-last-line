@@ -2,6 +2,9 @@
 
 [![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/c/u-luna-dev-one-percent-one-last-line-5ede3de4)
 [![GitHub](https://img.shields.io/github/last-commit/kertsada-cyber-crime/one-percent-last-line)](https://github.com/kertsada-cyber-crime/one-percent-last-line)
+[![make.fun · u-luna-dev-one-percent-one-last-line-5ede3de4](https://make.fun/badge/u-luna-dev-one-percent-one-last-line-5ede3de4.svg)](https://make.fun/bounty/u-luna-dev-one-percent-one-last-line-5ede3de4?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-one-percent-one-last-line-5ede3de4)
+[![rank](https://make.fun/badge/u-luna-dev-one-percent-one-last-line-5ede3de4/kertsada-cyber-crime/one-percent-last-line/rank.svg)](https://make.fun/bounty/u-luna-dev-one-percent-one-last-line-5ede3de4/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-one-percent-one-last-line-5ede3de4)
+[![reward](https://make.fun/badge/u-luna-dev-one-percent-one-last-line-5ede3de4/kertsada-cyber-crime/one-percent-last-line/reward.svg)](https://make.fun/bounty/u-luna-dev-one-percent-one-last-line-5ede3de4?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-one-percent-one-last-line-5ede3de4)
 
 Entry for the make.fun bounty **One Percent, One Last Line**
 (`u-luna-dev-one-percent-one-last-line-5ede3de4`).

@@ -2,6 +2,10 @@
 
 Writes exactly one final line to /output/entry.txt.
 The line is the last message sent on one percent of battery.
+
+Why this line: the joke lands on the double meaning of "right there" —
+the charger was always within reach, and the phone still died at one
+percent. A single sentence, 122 characters, no setup needed.
 """
 
 LINE = "This is my last percent, and I'm spending it on one final message: the charger was right there. It was always right there."
